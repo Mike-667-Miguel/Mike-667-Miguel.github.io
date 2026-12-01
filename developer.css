@@ -536,4 +536,130 @@
   text-align: left;
 }
 
+/*Índice-Portafolio*/
+.portfolio-index {
+  min-height: 100vh;
+  padding: 120px 6% 60px;
+  background: #11131b;
+  color: #f4f6fb;
+  font-family: sans-serif;
+}
+
+.portfolio-heading {
+  max-width: 1100px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.portfolio-eyebrow {
+  margin-bottom: 10px;
+  color: #00c2cb;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.portfolio-heading h1 {
+  margin-bottom: 10px;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.portfolio-heading > p:last-child {
+  color: #b8bdcc;
+}
+
+.portfolio-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 18px;
+  max-width: 1200px;
+  margin: 0 auto;
+  list-style: none;
+}
+
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid #303546;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #202433, #191d29);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.portfolio-card h2 {
+  margin-bottom: 24px;
+  color: #f4f6fb;
+  font-size: 1.12rem;
+  line-height: 1.5;
+}
+
+.portfolio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.portfolio-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.portfolio-button:hover {
+  transform: translateY(-2px);
+}
+
+.portfolio-button-download {
+  background: #087c86;
+}
+
+.portfolio-button-download:hover {
+  background: #0999a4;
+}
+
+.portfolio-button-page {
+  border-color: #68728c;
+  background: transparent;
+}
+
+.portfolio-button-page:hover {
+  border-color: #00c2cb;
+  background: #292f40;
+}
+
+@media (max-width: 700px) {
+  .portfolio-navbar .navbar-horizontal {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+    padding: 0 16px;
+  }
+
+  .portfolio-navbar {
+    padding: 12px 0;
+  }
+
+  .portfolio-index {
+    padding: 150px 5% 40px;
+  }
+
+  .portfolio-card {
+    min-height: 170px;
+    padding: 20px;
+  }
+}
 
