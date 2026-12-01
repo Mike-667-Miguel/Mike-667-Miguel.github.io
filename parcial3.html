@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Parcial 3</title>
     <link rel="stylesheet" href="developer.css">
 </head>
+<body>
 <header class="navbar-container">
   <nav class="navbar-horizontal">
     <a href="index.html" class="nav-link">Inicio</a>
@@ -37,6 +38,28 @@
     <p>Desplace para empezar</p>
   </div>
 </section>
+<section class="info-section">
+  <div class="info-contenedor">
+    <h1>La fotografía como testigo: extracción de metadatos GPS para geolocalización</h1>
+    <p>Miguel Ángel Salazar Martinez | 183833</p>
+    <p>Profesor: Servando López</p>
+    <p>Universidad Politécnica de San Luis Potosí</p>
+    <p>Actividad 15 | La fotografía como testigo</p>
+    <a href="images/Act15/SALAZAR_MARTINEZ_MIGUEL_ANGEL_ACT15.pdf" download="SALAZAR_MARTINEZ_MIGUEL_ANGEL_ACT15.pdf" class="btn-descargar" target="_blank" rel="noopener noreferrer">Descargar informe</a>
+
+    <h3>Objetivo y metodología</h3>
+    <p>La práctica utiliza ExifTool para examinar metadatos de documentos e imágenes y valorar cómo pueden aportar información sobre su origen, autoría, fechas y ubicación. El informe analiza el archivo de Word <em>WOA database application form.docx</em> y la fotografía <em>XiaomiMiMIA2Lite.jpg</em>.</p>
+
+    <h3>Análisis del documento</h3>
+    <p>El análisis del documento identificó la categoría “INTERPOL English”, la plantilla “G03 Basic Doc SP.dotx” y a OIPC - INTERPOL como compañía. Los metadatos indican 45 minutos de edición, a Carolyn Lejeune como creadora y última modificadora, y como fecha de creación el 3 de mayo de 2019 a las 15:35 UTC.</p>
+
+    <h3>Metadatos de la fotografía y geolocalización</h3>
+    <p>En la fotografía se identificaron ISO 100, una distancia focal de 3.8 mm (equivalente a 26 mm en formato de 35 mm), flash desactivado y fecha de creación del 28 de mayo de 2020 a las 18:11:41. Las coordenadas GPS registradas son <strong>51° 15′ 12.99″ N, 0° 32′ 21.93″ W</strong>, que permiten ubicar el punto donde se tomó la imagen.</p>
+
+    <h3>Conclusión</h3>
+    <p>La práctica demuestra que los metadatos pueden revelar información que no es evidente al observar un archivo: identidad de autoría, historial temporal y ubicación. Por ello, conviene revisarlos como parte del análisis y corroborar cualquier conclusión con otras evidencias.</p>
+  </div>
+</section>
 
 <!--Efecto Hero Section Parcial 3 | Act 16 -->
 <section class="hero-section16" id ="act16">
@@ -54,7 +77,25 @@
     <p>Universidad Politécnica de San Luis Potosi</p>
     <p>Actividad 16 | La verdad en los bits</p>
     <p>08/11/2026</p>
-    <br> 
+    <a href="images/Act16/SalazarMartinezMiguelAngel-ACT16.pdf" download="SalazarMartinezMiguelAngel-ACT16.pdf" class="btn-descargar" target="_blank" rel="noopener noreferrer">Descargar informe</a>
+
+    <h3>Adquisición forense bit a bit</h3>
+    <p>El análisis forense digital recopila y examina datos para comprender un incidente sin alterar la evidencia original. La actividad presenta la adquisición como el primer paso para obtener una copia de trabajo del dispositivo sospechoso, conservando los datos para su análisis posterior.</p>
+
+    <h3>Uso de FTK Imager</h3>
+    <p>La práctica documenta con capturas el proceso de instalación y uso de FTK Imager, una herramienta de AccessData que permite crear imágenes forenses de dispositivos de almacenamiento, como discos duros, memorias USB y tarjetas de memoria. Una imagen bit a bit conserva también los archivos y metadatos del medio, para analizarlos en un entorno controlado sin trabajar directamente sobre el original.</p>
+
+    <h3>Fases del análisis</h3>
+    <ul>
+      <li><strong>Adquisición:</strong> obtener una copia forense de la evidencia.</li>
+      <li><strong>Preservación:</strong> mantener intacta la muestra original.</li>
+      <li><strong>Análisis:</strong> examinar la copia obtenida.</li>
+      <li><strong>Documentación:</strong> registrar el procedimiento y los resultados.</li>
+      <li><strong>Presentación:</strong> comunicar los hallazgos con sustento verificable.</li>
+    </ul>
+
+    <h3>Conclusión</h3>
+    <p>La adquisición cuidadosa y la preservación de la evidencia son esenciales para que el análisis sea reproducible y pueda respaldar una investigación. FTK Imager facilita este proceso al crear una copia destinada al examen, en lugar de modificar el dispositivo original.</p>
   </div>
 </section>
 
@@ -73,8 +114,17 @@
     <p>Profesor: Servando López</p>
     <p>Universidad Politécnica de San Luis Potosi</p>
     <p>Actividad 17 | La memoria del crimen</p>
-    <p>12/11/2026</p>
-    <br> 
+    <p>14/11/2026</p>
+    <a href="images/Act17/SalazarMartinezMiguelAngel-ACT17.pdf" download="SalazarMartinezMiguelAngel-ACT17.pdf" class="btn-descargar" target="_blank" rel="noopener noreferrer">Descargar informe</a>
+
+    <h3>Contexto del caso</h3>
+    <p>La práctica plantea el análisis de un volcado de memoria RAM relacionado con una investigación criminal. La hipótesis del caso describe a un sospechoso conocido como “Morty”, posibles contactos mediante Reddit y Telegram, y comunicaciones asociadas con el secuestro de una víctima y la distribución de videos para exigir un rescate. Estos elementos son líneas de investigación que deben contrastarse con los artefactos digitales.</p>
+
+    <h3>Análisis con Volatility</h3>
+    <p>El informe propone utilizar Volatility para examinar la imagen de memoria <em>OtterCTF.vmem</em>. Entre los objetivos están identificar la fecha y hora del sistema, revisar procesos y conexiones, y correlacionar los artefactos con las hipótesis del caso. El análisis registra como marca de tiempo local del volcado el <strong>4 de agosto de 2018 a las 19:34:22 UTC</strong>.</p>
+
+    <h3>Conclusión</h3>
+    <p>La memoria RAM conserva rastros temporales de la actividad del equipo que pueden desaparecer al apagarlo. Su análisis permite reconstruir el estado del sistema y buscar relaciones entre procesos, comunicaciones y otros indicios, siempre documentando los comandos y resultados para sostener las conclusiones.</p>
   </div>
 </section>
 
@@ -93,8 +143,17 @@
     <p>Profesor: Servando López</p>
     <p>Universidad Politécnica de San Luis Potosi</p>
     <p>Actividad 18 La investigación forense</p>
-    <p>12/11/2026</p>
-    <br> 
+    <p>15/11/2026</p>
+    <a href="images/Act18/SalazarMartinezMiguelAngel-ACT18.pdf" download="SalazarMartinezMiguelAngel-ACT18.pdf" class="btn-descargar" target="_blank" rel="noopener noreferrer">Descargar informe</a>
+
+    <h3>Escenario de investigación</h3>
+    <p>La actividad se basa en una imagen de entrenamiento forense de NIST. El caso describe una computadora portátil Dell CPI, serie VLQLW, encontrada junto con una tarjeta inalámbrica PCMCIA y una antena externa 802.11b. La hipótesis de investigación relaciona el equipo con actividad de piratería y con un sospechoso identificado como Greg Schardt, conocido en línea como “Mr. Evil”.</p>
+
+    <h3>Objetivo y metodología</h3>
+    <p>El escenario plantea que el sospechoso pudo aprovechar puntos de acceso inalámbricos públicos para interceptar tráfico y obtener datos de tarjetas de crédito, nombres de usuario y contraseñas. La práctica indica descargar la imagen del caso “Hacking Case” y analizarla con Autopsy, creando un caso nuevo con el nombre <strong>INV01UPSLP</strong> y seleccionando el origen de datos de tipo imagen de disco o máquina virtual.</p>
+
+    <h3>Conclusión</h3>
+    <p>La investigación forense requiere revisar la imagen sin modificar la evidencia original y documentar el proceso. Las hipótesis sobre el uso de redes inalámbricas deben validarse mediante artefactos del disco y correlacionarse con los demás indicios antes de atribuir acciones al sospechoso.</p>
   </div>
 </section>
 
@@ -114,7 +173,23 @@
     <p>Universidad Politécnica de San Luis Potosi</p>
     <p>Actividad 19 Los primeros minutos cuentan</p>
     <p>12/11/2026</p>
-    <br> 
+    <a href="images/Act19/SalazarMartinezMiguelAngel-ACT19.pdf" download="SalazarMartinezMiguelAngel-ACT19.pdf" class="btn-descargar" target="_blank" rel="noopener noreferrer">Descargar informe</a>
+
+    <h3>Adquisición de evidencia en caliente</h3>
+    <p>La actividad presenta el escenario de un primer respondiente forense que debe recopilar información de un sistema Windows comprometido mientras está encendido. El informe pide documentar el procedimiento y explicar el propósito y resultado de cada comando, para conservar un registro claro de la adquisición.</p>
+
+    <h3>Comandos de recopilación</h3>
+    <ul>
+      <li><code>date /t</code> y <code>time /t</code>: consultar la fecha y hora del sistema.</li>
+      <li><code>tasklist</code>: obtener la lista de procesos en ejecución.</li>
+      <li><code>net start</code> y <code>Get-Service</code>: revisar los servicios del equipo desde el símbolo del sistema y PowerShell.</li>
+      <li><code>query user</code> y <code>net user</code>: consultar sesiones y cuentas de usuario.</li>
+      <li><code>ipconfig /all</code>: recopilar la configuración de red.</li>
+      <li><code>nbtstat -n</code>: identificar los nombres NetBIOS registrados localmente.</li>
+    </ul>
+
+    <h3>Conclusión</h3>
+    <p>La recopilación inicial de datos volátiles ayuda a preservar una fotografía del estado del sistema antes de que cambie. Registrar la hora, los procesos, servicios, usuarios y configuración de red permite orientar la investigación y facilita la revisión posterior de la evidencia.</p>
   </div>
 </section>
 
@@ -185,7 +260,6 @@
   </div><br><br>
 </section>
 
-<body>
     <footer class="footer">
       <div class="footer-contenido">
         <h3>Miguel Angel Salazar Martinez</h3>
